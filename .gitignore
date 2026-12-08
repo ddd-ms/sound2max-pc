@@ -1,0 +1,21 @@
+# Python environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local runtime state & logs (may contain LAN IPs / user prefs)
+config.json
+*.log
+
+# Build artifacts & release archives
+Sound2Max.exe
+dist/
+build_tmp/
+*.zip
+
+# Third-party VB-CABLE driver binaries (download from https://vb-audio.com/Cable/)
+driver/
+
+# Temporary previews
+*_tmp.png
+*_probe.png
