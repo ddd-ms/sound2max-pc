@@ -1,6 +1,8 @@
-# Sound2Max PC — Xiaomi Sound 2 Max Windows 虚拟声卡（AirPlay 2）
+# Sound2Max PC — 小米 Sound 2 Max Windows 电脑无线音箱 / 虚拟声卡（AirPlay 2）
 
-把 **Xiaomi Sound 2 Max**（型号 `OH1M`，兼容大多数 AirPlay 2 音箱）变成 **Windows 原生无线声音输出设备**：在系统音量输出列表中直接选择 **`Xiaomi Sound 2 Max (AirPlay 2)`**，电脑音频即通过局域网 **AirPlay 2** 实时无线推流至音箱。
+> Turn **Xiaomi Sound 2 Max** (`OH1M`, and compatible AirPlay 2 speakers) into a native **Windows AirPlay 2 wireless audio output / virtual sound card** — zero-dependency ~123 KB native C# (.NET 4.8) sender with lossless 48 kHz ALAC & AAC, low-latency buffer, and real-time telemetry.
+
+把 **小米 Sound 2 Max（Xiaomi Sound 2 Max）**（型号 `OH1M`，兼容大多数 AirPlay 2 音箱）变成 **Windows 电脑原生无线声音输出设备**：在系统音量输出列表中直接选择 **`Xiaomi Sound 2 Max (AirPlay 2)`**，电脑音频即可通过局域网 **AirPlay 2** 实时无线推流至小米音箱，像本地有线音箱一样无缝播放。
 
 核心客户端采用纯原生 C#（Windows 10/11 内置 **.NET Framework 4.8**，免装 SDK/Python），编译出的单文件 **`Sound2Max.exe` 仅 ~123 KB**，零第三方 DLL 依赖。
 
